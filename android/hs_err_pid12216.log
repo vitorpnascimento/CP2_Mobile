@@ -1,0 +1,224 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes. Error detail: AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:44), pid=12216, tid=9856
+#
+# JRE version:  (17.0.15+6) (build )
+# Java VM: OpenJDK 64-Bit Server VM (17.0.15+6-LTS, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew D:\ReactNative\Teste\android\\gradle\wrapper\gradle-wrapper.jar app:installDebug -PreactNativeDevServerPort=8081
+
+Host: Intel(R) Core(TM) i7-14700, 28 cores, 31G,  Windows 11 , 64 bit Build 26100 (10.0.26100.4202)
+Time: Mon Oct  6 10:21:42 2025 E. South America Standard Time elapsed time: 0.142845 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000022eb0871eb0):  JavaThread "Unknown thread" [_thread_in_vm, id=9856, stack(0x000000935c900000,0x000000935ca00000)]
+
+Stack: [0x000000935c900000,0x000000935ca00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x6887a9]
+V  [jvm.dll+0x83f5a8]
+V  [jvm.dll+0x841053]
+V  [jvm.dll+0x8416c3]
+V  [jvm.dll+0x2496ef]
+V  [jvm.dll+0xa7813]
+V  [jvm.dll+0x2ddf27]
+V  [jvm.dll+0x81149f]
+V  [jvm.dll+0x370d21]
+V  [jvm.dll+0x7f011f]
+V  [jvm.dll+0x3f781e]
+V  [jvm.dll+0x3f9351]
+C  [jli.dll+0x52a0]
+C  [ucrtbase.dll+0x37b0]
+C  [KERNEL32.DLL+0x2e8d7]
+C  [ntdll.dll+0x3c34c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ffc9faaefd8, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x0000022eb0871eb0 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=9856, stack(0x000000935c900000,0x000000935ca00000)]
+
+Threads with active compile tasks:
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000000000000, size: 0 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Empty>
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.005 Loaded shared library C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff695460000 - 0x00007ff69546e000 	C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\java.exe
+0x00007ffd4b1a0000 - 0x00007ffd4b405000 	C:\windows\SYSTEM32\ntdll.dll
+0x00007ffd4aed0000 - 0x00007ffd4af99000 	C:\windows\System32\KERNEL32.DLL
+0x00007ffd48650000 - 0x00007ffd48a38000 	C:\windows\System32\KERNELBASE.dll
+0x00007ffd48380000 - 0x00007ffd484cb000 	C:\windows\System32\ucrtbase.dll
+0x00007ffcc6f90000 - 0x00007ffcc6fa7000 	C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\jli.dll
+0x00007ffc9fc80000 - 0x00007ffc9fc9d000 	C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\VCRUNTIME140.dll
+0x00007ffd4ab60000 - 0x00007ffd4ad2a000 	C:\windows\System32\USER32.dll
+0x00007ffd30470000 - 0x00007ffd3070a000 	C:\windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.4202_none_3e0698d4e335f517\COMCTL32.dll
+0x00007ffd48570000 - 0x00007ffd48597000 	C:\windows\System32\win32u.dll
+0x00007ffd49e50000 - 0x00007ffd49e7b000 	C:\windows\System32\GDI32.dll
+0x00007ffd48bc0000 - 0x00007ffd48cf7000 	C:\windows\System32\gdi32full.dll
+0x00007ffd485a0000 - 0x00007ffd48643000 	C:\windows\System32\msvcp_win.dll
+0x00007ffd4aa30000 - 0x00007ffd4aad9000 	C:\windows\System32\msvcrt.dll
+0x00007ffd49f40000 - 0x00007ffd49f70000 	C:\windows\System32\IMM32.DLL
+0x00007ffd1f0d0000 - 0x00007ffd1f0dc000 	C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\vcruntime140_1.dll
+0x00007ffc9fbf0000 - 0x00007ffc9fc7d000 	C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\msvcp140.dll
+0x00007ffc9ef70000 - 0x00007ffc9fbe2000 	C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\server\jvm.dll
+0x00007ffd49e80000 - 0x00007ffd49f33000 	C:\windows\System32\ADVAPI32.dll
+0x00007ffd4ae20000 - 0x00007ffd4aec6000 	C:\windows\System32\sechost.dll
+0x00007ffd4a870000 - 0x00007ffd4a985000 	C:\windows\System32\RPCRT4.dll
+0x00007ffd4b020000 - 0x00007ffd4b094000 	C:\windows\System32\WS2_32.dll
+0x00007ffd47a30000 - 0x00007ffd47a8e000 	C:\windows\SYSTEM32\POWRPROF.dll
+0x00007ffd38710000 - 0x00007ffd3871b000 	C:\windows\SYSTEM32\VERSION.dll
+0x00007ffd403f0000 - 0x00007ffd40425000 	C:\windows\SYSTEM32\WINMM.dll
+0x00007ffd47a10000 - 0x00007ffd47a24000 	C:\windows\SYSTEM32\UMPDC.dll
+0x00007ffd47070000 - 0x00007ffd4708b000 	C:\windows\SYSTEM32\kernel.appcore.dll
+0x00007ffd1ded0000 - 0x00007ffd1deda000 	C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\jimage.dll
+0x00007ffd45760000 - 0x00007ffd459a1000 	C:\windows\SYSTEM32\DBGHELP.DLL
+0x00007ffd49ac0000 - 0x00007ffd49e45000 	C:\windows\System32\combase.dll
+0x00007ffd4ad30000 - 0x00007ffd4ae11000 	C:\windows\System32\OLEAUT32.dll
+0x00007ffd36ef0000 - 0x00007ffd36f29000 	C:\windows\SYSTEM32\dbgcore.DLL
+0x00007ffd484d0000 - 0x00007ffd48569000 	C:\windows\System32\bcryptPrimitives.dll
+0x00007ffc9ef40000 - 0x00007ffc9ef65000 	C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin;C:\windows\SYSTEM32;C:\windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.4202_none_3e0698d4e335f517;C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin\server
+
+VM Arguments:
+jvm_args: -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew 
+java_command: D:\ReactNative\Teste\android\\gradle\wrapper\gradle-wrapper.jar app:installDebug -PreactNativeDevServerPort=8081
+java_class_path (initial): D:\ReactNative\Teste\android\\gradle\wrapper\gradle-wrapper.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 12                                        {product} {ergonomic}
+     uint ConcGCThreads                            = 5                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 20                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 67108864                                  {product} {command line}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 67108864                                  {product} {command line}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 67108864                                  {product} {command line}
+    uintx NonNMethodCodeHeapSize                   = 7602480                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122027880                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122027880                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 67108864                               {manageable} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\
+PATH=D:\ReactNative\Teste\node_modules\.bin;D:\ReactNative\Teste\node_modules\.bin;D:\ReactNative\node_modules\.bin;D:\node_modules\.bin;C:\Users\Administrator\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;c:\Users\labsfiap\.vscode\extensions\arm.vscode-cmsis-debugger-0.3.1-win32-x64\tools\pyocd;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files\Microsoft\jdk-17.0.15.6-hotspot\bin;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\Program Files\Microsoft MPI\Bin\;C:\ProgramData\anaconda3\;C:\ProgramData\anaconda3\\scripts;C:\ProgramData\anaconda3\\Library\Bin;C:\mingw64\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\Microsoft VS Code\bin;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Common Files\Autodesk Shared\;C:\Program Files\Amazon\AWSCLIV2\;C:\OpenSource\php-8.4.7;C:\composer;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Microchip\xc8\v3.00\bin;C:\Program Files\Microchip\xc-dsc\v3.21\bin;C:\Program Files\Microchip\xc16\v2.10\bin;C:\Program Files\Microchip\xc32\v4.60\bin;C:\Program Files\Git\cmd;C:\OpenSource\gradle-8.14.1\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\PuTTY\;C:\Program Files\Rancher Desktop\resources\resources\win32\bin\;C:\Program Files\Rancher Desktop\resources\resources\win32\docker-cli-plugins\;C:\Program Files\Rancher Desktop\resources\resources\linux\bin\;C:\Program Files\Rancher Desktop\resources\resources\linux\docker-cli-plugins\;C:\Android\SDK\platform-tools;C:\Android\SDK\tools;C:\Program Files\Vagrant\bin;C:\Program Files (x86)\WinSCP\;C:\dev\FlutterSDK\flutter\bin;C:\OpenSource\apache-maven-3.9.9\bin;C:\OpenSource\apache-tomcat-11.0.8\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\labsfiap\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\PyCharm Community Edition 2025.1.1\bin;;C:\Users\labsfiap\.dotnet\tools;C:\Users\Administrator\AppData\Roaming\Composer\vendor\bin;C:\Users\Administrator\AppData\Local\GitHubDesktop\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1.1.1\bin;;C:\intelFPGA\18.1\modelsim_ase\win32aloem;C:\Users\Administrator\AppData\Roaming\npm;C:\intelFPGA_lite\24.1std\questa_fse\win64;;C:\Program Files\JetBrains\JetBrains Rider 2025.1.2\bin;
+USERNAME=labsfiap
+LANG=en_US.UTF-8
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+TMP=C:\Users\labsfiap\AppData\Local\Temp
+TEMP=C:\Users\labsfiap\AppData\Local\Temp
+
+
+
+Periodic native trim disabled
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 26100 (10.0.26100.4202)
+OS uptime: 1 days 22:55 hours
+Hyper-V role detected
+
+CPU: total 28 (initial active 28) (14 cores per cpu, 2 threads per core) family 6 model 183 stepping 1 microcode 0x12b, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, sha, fma, vzeroupper, clflush, clflushopt, clwb, hv
+Processor Information for the first 28 processors :
+  Max Mhz: 2100, Current Mhz: 2100, Mhz Limit: 2100
+
+Memory: 4k page, system-wide physical 32454M (725M free)
+TotalPageFile size 32454M (AvailPageFile size 43M)
+current process WorkingSet (physical memory assigned to process): 11M, peak: 11M
+current process commit charge ("private bytes"): 25M, peak: 26M
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.15+6-LTS) for windows-amd64 JRE (17.0.15+6-LTS), built on Apr  9 2025 22:27:25 by "MicrosoftCorporation" with unknown MS VC++:1939
+
+END.
