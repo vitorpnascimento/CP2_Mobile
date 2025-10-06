@@ -185,7 +185,7 @@ export default function App() {
   );
 }
 
-/* ====================== Stylesheet (igual às aulas) ====================== */
+/* ====================== Stylesheet  ====================== */
 
 const base = StyleSheet.create({
   container: { flex: 1 },
@@ -335,4 +335,4 @@ TESTE/
 
 ## 5️⃣ Link do GitHub
 
-(cola aqui o link do repositório que você vai subir)
+https://github.com/vitorpnascimento/CP2_Mobile
