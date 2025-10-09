@@ -1,102 +1,125 @@
 Aluno: Vitor Pinheiro Nascimento (RM 553693)
+
 Professor: Fernando Bastos
-Data: 08/10/2025   
 
+Data: 10/08/2025
 
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+Este é um novo projeto [**React Native**](https://reactnative.dev), iniciado usando [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
-# Getting Started
+# Começando
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+> **Nota**: Certifique-se de ter concluído o guia [Configure Seu Ambiente](https://reactnative.dev/docs/set-up-your-environment) antes de prosseguir.
 
-## Step 1: Start Metro
+## Passo 1: Inicie o metrô
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+Primeiro, você precisará executar **Metro**, a ferramenta de construção JavaScript para React Native.
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+Para iniciar o servidor Metro dev, execute o seguinte comando a partir da raiz do seu projeto React Native:
 
 ```sh
-# Using npm
-npm start
 
-# OR using Yarn
-yarn start
+# Usando npm
+
+Início do npm
+
+# OU usando Fio
+
+Início do fio
+
 ```
 
-## Step 2: Build and run your app
+## Passo 2: Crie e execute seu aplicativo
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+Com o Metro em execução, abra uma nova janela/painel do terminal a partir da raiz do seu projeto React Native e use um dos seguintes comandos para criar e executar seu aplicativo Android ou iOS:
 
 ### Android
 
 ```sh
-# Using npm
-npm run android
 
-# OR using Yarn
-yarn android
+# Usando npm
+
+Npm execute android
+
+# OU usando Fio
+
+Fio andróide
+
 ```
 
-### iOS
+### IOS
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+Para iOS, lembre-se de instalar as dependências do CocoaPods (isso só precisa ser executado no primeiro clone ou após a atualização dos deps nativos).
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Na primeira vez que você criar um novo projeto, execute o bundler Ruby para instalar o próprio CocoaPods:
 
 ```sh
-bundle install
+
+Instalação do pacote
+
 ```
 
-Then, and every time you update your native dependencies, run:
+Então, e toda vez que você atualizar suas dependências nativas, execute:
 
 ```sh
-bundle exec pod install
+
+Instalação do pacote exec pod
+
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+Para mais informações, visite [Guia de Introdução do CocoaPods](https://guides.cocoapods.org/using/getting-started.html).
 
 ```sh
-# Using npm
-npm run ios
 
-# OR using Yarn
-yarn ios
+# Usando npm
+
+Npm execute ios
+
+# OU usando Fio
+
+Fio ios
+
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+Se tudo estiver configurado corretamente, você deve ver seu novo aplicativo em execução no Emulador Android, no iOS Simulator ou no seu dispositivo conectado.
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+Esta é uma maneira de executar seu aplicativo — você também pode criá-lo diretamente do Android Studio ou Xcode.
 
-## Step 3: Modify your app
+## Passo 3: Modifique seu aplicativo
 
-Now that you have successfully run the app, let's make changes!
+Agora que você executou o aplicativo com sucesso, vamos fazer alterações!
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+Abra `App.tsx` no editor de texto de sua escolha e faça algumas alterações. Quando você salvar, seu aplicativo atualizará automaticamente e refletirá essas alterações — isso é alimentado por [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+Quando você deseja recarregar à força, por exemplo, para redefinir o estado do seu aplicativo, você pode realizar uma recarga completa:
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+- **Android**: Pressione a tecla <kbd>R</kbd> duas vezes ou selecione **"Recarregar"** no **Menu Dev**, acessado via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) ou <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
 
-## Congratulations! :tada:
+- **IOS**: Pressione <kbd>R</kbd> no iOS Simulator.
 
-You've successfully run and modified your React Native App. :partying_face:
+## Parabéns! :tada:
 
-### Now what?
+Você executou e modificou com sucesso seu aplicativo React Native. :partying_face:
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+### E agora?
 
-# Troubleshooting
+- Se você quiser adicionar este novo código React Native a um aplicativo existente, confira o [Guia de integração](https://reactnative.dev/docs/integration-with-existing-apps).
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+- Se você está curioso para saber mais sobre o React Native, confira os [docs](https://reactnative.dev/docs/getting-started).
 
-# Learn More
+# Solução de problemas
 
-To learn more about React Native, take a look at the following resources:
+Se você estiver tendo problemas para fazer as etapas acima funcionarem, consulte a página [Sonção de problemas](https://reactnative.dev/docs/troubleshooting).
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+# Saiba Mais
+
+Para saber mais sobre o React Native, dê uma olhada nos seguintes recursos:
+
+- [Site React Native](https://reactnative.dev) - saiba mais sobre o React Native.
+
+- [Introdução](https://reactnative.dev/docs/environment-setup) - uma **visão geral** do React Native e como configurar seu ambiente.
+
+- [Aprenda o Básico](https://reactnative.dev/docs/getting-started) - um **tour guiado** do React Native **básico**.
+
+- [Blog](https://reactnative.dev/blog) - leia as últimas postagens oficiais do React Native **Blog**.
+
+- [`@facebook/react-native`](https://github.com/facebook/react-native) - o Código Aberto; GitHub **repositório** para React Native.
